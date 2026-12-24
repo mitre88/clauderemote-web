@@ -28,7 +28,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "ClaudeRemote — Control Claude Code from Your iPhone",
     description: "Send prompts, monitor sessions, manage workflows — all from your iPhone, even miles away from your Mac.",
-    url: "https://clauderemote.vercel.app",
+    url: "https://clauderemote-web.vercel.app",
     siteName: "ClaudeRemote",
     images: [
       {
@@ -58,9 +58,9 @@ export const metadata: Metadata = {
       "max-snippet": -1,
     },
   },
-  metadataBase: new URL("https://clauderemote.vercel.app"),
+  metadataBase: new URL("https://clauderemote-web.vercel.app"),
   alternates: {
-    canonical: "https://clauderemote.vercel.app",
+    canonical: "https://clauderemote-web.vercel.app",
   },
 };
 
