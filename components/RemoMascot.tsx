@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { useEffect, useState } from "react";
 
 type MoodState = "idle" | "happy" | "thinking" | "excited";
@@ -60,6 +61,7 @@ export default function RemoMascot({
 
   // Micro bounce whenever mood changes
   useEffect(() => {
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
     setBounce(true);
     const t = setTimeout(() => setBounce(false), 420);
     return () => clearTimeout(t);
@@ -100,7 +102,7 @@ export default function RemoMascot({
           className="w-full h-full"
           style={{ animation: "remo-breathe 3.2s ease-in-out infinite" }}
         >
-          <img
+          <Image
             src="/mascot/remo.png"
             alt=""
             width={size}

@@ -93,7 +93,7 @@ export default function HowItWorks() {
             style={{
               background: "rgba(155, 89, 182, 0.1)",
               border: "1px solid rgba(155, 89, 182, 0.3)",
-              color: "#9B59B6",
+              color: "#D5A4ED",
             }}
           >
             How It Works
@@ -135,8 +135,8 @@ export default function HowItWorks() {
                     <div
                       className="flex-shrink-0 w-12 h-12 rounded-full flex items-center justify-center font-black text-sm"
                       style={{
-                        background: "linear-gradient(135deg, #FF8C00, #E05000)",
-                        color: "white",
+                        background: "linear-gradient(135deg, #FF8C00, #FF7300)",
+                        color: "#1A1208",
                         boxShadow: "0 4px 16px rgba(255, 140, 0, 0.4)",
                       }}
                     >

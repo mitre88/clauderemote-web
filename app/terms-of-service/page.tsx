@@ -1,10 +1,11 @@
-import type { Metadata } from "next";
+import { pageMetadata } from "../pageMetadata";
 import Link from "next/link";
 
-export const metadata: Metadata = {
-  title: "Terms of Service — ClaudeRemote",
-  description: "ClaudeRemote terms of service. Clear, fair terms for using the app.",
-};
+export const metadata = pageMetadata(
+  "/terms-of-service",
+  "Terms of Service — ClaudeRemote",
+  "ClaudeRemote terms of service. Clear, fair terms for using the app.",
+);
 
 export default function TermsOfService() {
   return (
@@ -55,7 +56,7 @@ export default function TermsOfService() {
         >
           Terms of Service
         </h1>
-        <p className="text-sm mb-12" style={{ color: "#7A6A50" }}>
+        <p className="text-sm mb-12" style={{ color: "#BCA585" }}>
           Last updated: January 1, 2026
         </p>
 
@@ -91,16 +92,7 @@ export default function TermsOfService() {
               ClaudeRemote is released under the MIT License. You are free to use, copy, modify, merge,
               publish, distribute, sublicense, and sell copies of the software, subject to the conditions
               of the MIT License. The full license text is available in the{" "}
-              <a
-                href="https://github.com/mitre88/clauderemote"
-                className="underline transition-colors"
-                style={{ color: "#FF8C00" }}
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                GitHub repository
-              </a>
-              .
+              GitHub repository.
             </p>
           </section>
 
@@ -188,15 +180,7 @@ export default function TermsOfService() {
             </h2>
             <p className="leading-relaxed">
               For questions about these terms, open an issue on{" "}
-              <a
-                href="https://github.com/mitre88/clauderemote"
-                className="underline transition-colors"
-                style={{ color: "#FF8C00" }}
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                GitHub
-              </a>{" "}
+              GitHub{" "}
               or visit our{" "}
               <Link
                 href="/support"
