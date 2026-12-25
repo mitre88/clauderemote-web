@@ -37,7 +37,7 @@ const sessions = [
 
 const statusConfig = {
   running: { color: "#FF9800", label: "Running", dot: true },
-  done: { color: "#4CAF50", label: "Done", dot: false },
+  done: { color: "#80D885", label: "Done", dot: false },
   waiting: { color: "#87CEEB", label: "Waiting", dot: false },
 };
 
@@ -94,7 +94,7 @@ export default function PhoneMockup() {
               </svg>
               <div
                 className="text-xs font-bold"
-                style={{ color: "#4CAF50" }}
+                style={{ color: "#80D885" }}
               >
                 87%
               </div>
@@ -105,7 +105,7 @@ export default function PhoneMockup() {
           <div className="px-4 py-3">
             <div className="flex items-center justify-between mb-1">
               <div>
-                <h1
+                <div
                   className="font-black text-lg leading-tight"
                   style={{
                     background: "linear-gradient(135deg, #FF8C00, #FFB347)",
@@ -114,7 +114,7 @@ export default function PhoneMockup() {
                   }}
                 >
                   ClaudeRemote
-                </h1>
+                </div>
                 <p className="text-xs" style={{ color: "#A0896A" }}>
                   MacBook Pro connected
                 </p>
@@ -133,7 +133,7 @@ export default function PhoneMockup() {
               style={{ background: "rgba(76, 175, 80, 0.1)", border: "1px solid rgba(76,175,80,0.2)" }}
             >
               <div className="w-2 h-2 rounded-full bg-status-green animate-pulse" />
-              <span className="text-xs font-medium" style={{ color: "#4CAF50" }}>
+              <span className="text-xs font-medium" style={{ color: "#80D885" }}>
                 Connected • MacBook-Pro-Alex.local
               </span>
             </div>
@@ -176,15 +176,15 @@ export default function PhoneMockup() {
                           }}
                         />
                         <span
-                          className="text-xs font-mono font-bold truncate"
+                          className="text-xs font-mono font-bold break-words min-w-0"
                           style={{ color: "#F5E6D3" }}
                         >
                           {session.name}
                         </span>
                       </div>
                       <p
-                        className="text-xs truncate"
-                        style={{ color: "#7A6A50" }}
+                        className="text-xs break-words"
+                        style={{ color: "#BCA585" }}
                       >
                         {session.lastMessage}
                       </p>
@@ -199,7 +199,7 @@ export default function PhoneMockup() {
                       >
                         {status.label}
                       </span>
-                      <span className="text-xs" style={{ color: "#5A4A30" }}>
+                      <span className="text-xs" style={{ color: "#BCA585" }}>
                         {session.time}
                       </span>
                     </div>
@@ -209,8 +209,8 @@ export default function PhoneMockup() {
             })}
 
             {/* New session button */}
-            <button
-              className="w-full rounded-xl py-2.5 text-sm font-bold transition-colors mt-1"
+            <div
+              className="w-full rounded-xl py-2.5 text-center text-sm font-bold mt-1"
               style={{
                 background: "linear-gradient(135deg, rgba(255,140,0,0.2), rgba(255,107,0,0.1))",
                 border: "1px solid rgba(255,140,0,0.3)",
@@ -218,7 +218,7 @@ export default function PhoneMockup() {
               }}
             >
               + New Session
-            </button>
+            </div>
           </div>
         </div>
       </div>

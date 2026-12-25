@@ -42,7 +42,7 @@ const config: Config = {
         text: {
           primary: "#FFFFFF",
           warm: "#F5E6D3",
-          muted: "#A0896A",
+          muted: "#BCA585",
         },
         status: {
           green: "#4CAF50",

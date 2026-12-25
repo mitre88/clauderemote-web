@@ -10,16 +10,18 @@ import Footer from "@/components/Footer";
 
 export default function Home() {
   return (
-    <main className="min-h-screen bg-bg-dark overflow-x-hidden">
-      <Hero />
-      <Features />
-      <SmartAssistant />
-      <HowItWorks />
-      <AppPreview />
-      <MeetRemo />
-      <TechStack />
-      <Download />
+    <>
+      <main className="min-h-screen bg-bg-dark overflow-x-hidden">
+        <Hero />
+        <Features />
+        <SmartAssistant />
+        <HowItWorks />
+        <AppPreview />
+        <MeetRemo />
+        <TechStack />
+        <Download />
+      </main>
       <Footer />
-    </main>
+    </>
   );
 }

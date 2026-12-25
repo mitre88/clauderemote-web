@@ -1,18 +1,21 @@
-import type { Metadata } from "next";
+import { pageMetadata } from "../pageMetadata";
 import Link from "next/link";
 
-export const metadata: Metadata = {
-  title: "Support — ClaudeRemote",
-  description: "Get help with ClaudeRemote. Find answers to common questions or reach out on GitHub.",
-};
+export const metadata = pageMetadata(
+  "/support",
+  "Support — ClaudeRemote",
+  "Get help with ClaudeRemote. Find answers to common questions.",
+);
 
 export default function Support() {
   const faqs = [
     {
+      id: "setup",
       q: "How do I set up the relay server on my Mac?",
       a: "Run `npx clauderemote-relay` in your terminal. The relay will start automatically and advertise itself on your local network via Bonjour. Keep the terminal window open while using the app.",
     },
     {
+      id: "connection",
       q: "My iPhone can't find my Mac. What should I do?",
       a: "Make sure both devices are on the same WiFi network. Check that the relay server is running on your Mac. On iPhone, try pulling down to refresh the discovery list. If still not working, check that your Mac's firewall isn't blocking the relay port (default: 8765).",
     },
@@ -29,6 +32,7 @@ export default function Support() {
       a: "ClaudeRemote is fully localized in English, Spanish (Español), French (Français), Chinese Simplified (中文), and Portuguese (Português). The app follows your iPhone's system language automatically.",
     },
     {
+      id: "sessions",
       q: "How do I create a new Claude Code session from my iPhone?",
       a: "Tap the '+' button on the Sessions screen. Enter your working directory path and initial prompt. The relay will start a new Claude Code session on your Mac with those parameters.",
     },
@@ -90,7 +94,7 @@ export default function Support() {
         >
           Support
         </h1>
-        <p className="text-lg mb-12" style={{ color: "#7A6A50" }}>
+        <p className="text-lg mb-12" style={{ color: "#BCA585" }}>
           Need help with ClaudeRemote? We&apos;ve got you covered.
         </p>
 
@@ -99,32 +103,27 @@ export default function Support() {
           {[
             {
               icon: "📖",
-              title: "Documentation",
-              desc: "Full setup guide and API reference",
-              href: "https://github.com/mitre88/clauderemote#readme",
-              external: true,
+              title: "Setup",
+              desc: "Run the relay on your Mac",
+              href: "#setup",
             },
             {
               icon: "🐛",
-              title: "Report a Bug",
-              desc: "Found an issue? Let us know on GitHub",
-              href: "https://github.com/mitre88/clauderemote/issues/new",
-              external: true,
+              title: "Troubleshooting",
+              desc: "Connect your iPhone to your Mac",
+              href: "#connection",
             },
             {
               icon: "💡",
-              title: "Feature Request",
-              desc: "Suggest improvements or new features",
-              href: "https://github.com/mitre88/clauderemote/discussions",
-              external: true,
+              title: "Sessions",
+              desc: "Create a new session",
+              href: "#sessions",
             },
           ].map((item) => (
             <a
               key={item.title}
               href={item.href}
-              target={item.external ? "_blank" : undefined}
-              rel={item.external ? "noopener noreferrer" : undefined}
-              className="block p-5 rounded-2xl transition-all duration-200 hover:scale-105"
+              className="block p-5 rounded-2xl transition-all duration-200 motion-safe:hover:scale-105"
               style={{
                 background: "linear-gradient(145deg, #3A2E1E, #2A1F10)",
                 border: "1px solid rgba(255,140,0,0.15)",
@@ -135,7 +134,7 @@ export default function Support() {
               <div className="font-bold mb-1" style={{ color: "#F5E6D3" }}>
                 {item.title}
               </div>
-              <div className="text-sm" style={{ color: "#7A6A50" }}>
+              <div className="text-sm" style={{ color: "#BCA585" }}>
                 {item.desc}
               </div>
             </a>
@@ -158,6 +157,7 @@ export default function Support() {
               }}
             >
               <summary
+                id={faq.id}
                 className="flex items-center justify-between px-6 py-5 cursor-pointer font-semibold list-none"
                 style={{ color: "#F5E6D3" }}
               >
@@ -172,7 +172,7 @@ export default function Support() {
               </summary>
               <div
                 className="px-6 pb-5 leading-relaxed"
-                style={{ color: "#A0896A" }}
+                style={{ color: "#BCA585" }}
               >
                 {faq.a}
               </div>
@@ -192,17 +192,12 @@ export default function Support() {
           <h3 className="text-xl font-bold mb-2" style={{ color: "#F5E6D3" }}>
             Still need help?
           </h3>
-          <p className="mb-6" style={{ color: "#7A6A50" }}>
+          <p className="mb-6" style={{ color: "#BCA585" }}>
             Open an issue on GitHub and the community will help you out.
           </p>
-          <a
-            href="https://github.com/mitre88/clauderemote/issues"
-            className="btn-primary"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Open an Issue on GitHub
-          </a>
+          <p className="text-sm text-text-muted">
+            GitHub issues require access to <code>mitre88/clauderemote</code>.
+          </p>
         </div>
       </main>
     </div>

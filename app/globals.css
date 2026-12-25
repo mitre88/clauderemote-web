@@ -55,7 +55,7 @@ body {
 }
 
 .gradient-text-purple {
-  background: linear-gradient(135deg, #9B59B6, #C39BD3);
+  background: linear-gradient(135deg, #BD85D5, #C39BD3);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
@@ -74,8 +74,8 @@ body {
 }
 
 .btn-primary {
-  background: linear-gradient(135deg, #FF8C00 0%, #FF6B00 50%, #E05000 100%);
-  color: white;
+  background: linear-gradient(135deg, #FF8C00 0%, #FF6B00 50%, #FF7300 100%);
+  color: #1A1208;
   font-weight: 700;
   padding: 14px 32px;
   border-radius: 14px;
@@ -132,4 +132,41 @@ body {
 @keyframes remo-sparkle {
   0%, 100% { opacity: 0.3; transform: scale(0.8) rotate(0deg); }
   50% { opacity: 1; transform: scale(1.2) rotate(180deg); }
+}
+
+:focus-visible {
+  outline: 3px solid #87CEEB;
+  outline-offset: 3px;
+}
+
+summary:focus-visible {
+  outline-offset: -4px;
+}
+
+/* Keyboard navigation can reach a section before its reveal observer runs. */
+.opacity-0:focus-within {
+  opacity: 1;
+  transform: none;
+  transition: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *, *::before, *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+
+  /* Reveal offscreen content immediately, including on the server render. */
+  .opacity-0 {
+    opacity: 1;
+    transform: none;
+  }
+
+  .btn-primary:hover, .btn-secondary:hover, button, [role="img"] > div {
+    transform: none !important;
+  }
 }

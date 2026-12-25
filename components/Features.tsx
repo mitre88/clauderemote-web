@@ -106,7 +106,7 @@ export default function Features() {
             >
               {/* Icon */}
               <div
-                className="w-14 h-14 rounded-xl flex items-center justify-center text-2xl mb-4 transition-transform duration-300 group-hover:scale-110"
+                className="w-14 h-14 rounded-xl flex items-center justify-center text-2xl mb-4 transition-transform duration-300 motion-safe:group-hover:scale-110"
                 style={{
                   background: `rgba(${feature.color === "#FF8C00" ? "255, 140, 0" : feature.color === "#9B59B6" ? "155, 89, 182" : feature.color === "#87CEEB" ? "135, 206, 235" : feature.color === "#4CAF50" ? "76, 175, 80" : "255, 255, 0"}, 0.15)`,
                   border: `1px solid ${feature.color}30`,

@@ -85,7 +85,7 @@ const efforts: Array<{
 
 function Bars({ count, total = 5, color }: { count: number; total?: number; color: string }) {
   return (
-    <div className="flex gap-1">
+    <div className="flex gap-1" role="img" aria-label={`${count} of ${total}`}>
       {Array.from({ length: total }).map((_, i) => (
         <span
           key={i}
@@ -209,7 +209,7 @@ export default function SmartAssistant() {
                       className="group relative px-4 py-3 rounded-2xl text-left transition-all duration-300"
                       style={{
                         background: selected
-                          ? "linear-gradient(135deg, #FF8C00 0%, #E05000 100%)"
+                          ? "linear-gradient(135deg, #FF8C00 0%, #FF7300 100%)"
                           : "rgba(42, 31, 16, 0.6)",
                         border: `1px solid ${
                           selected ? "rgba(255, 140, 0, 0.8)" : "rgba(255, 140, 0, 0.2)"
@@ -223,14 +223,14 @@ export default function SmartAssistant() {
                     >
                       <div
                         className="text-sm font-bold"
-                        style={{ color: selected ? "#FFFFFF" : "#F5E6D3" }}
+                        style={{ color: selected ? "#1A1208" : "#F5E6D3" }}
                       >
                         {m.name}
                       </div>
                       <div
                         className="text-[10px] font-medium mt-0.5"
                         style={{
-                          color: selected ? "rgba(255,255,255,0.85)" : "#A0896A",
+                          color: selected ? "#1A1208" : "#BCA585",
                         }}
                       >
                         {m.tagline}
@@ -260,7 +260,7 @@ export default function SmartAssistant() {
                       className="group px-4 py-3 rounded-2xl text-left transition-all duration-300"
                       style={{
                         background: selected
-                          ? "linear-gradient(135deg, #9B59B6 0%, #6F3B84 100%)"
+                          ? "linear-gradient(135deg, #88499F 0%, #6F3B84 100%)"
                           : "rgba(42, 31, 16, 0.6)",
                         border: `1px solid ${
                           selected ? "rgba(155, 89, 182, 0.8)" : "rgba(155, 89, 182, 0.2)"
@@ -281,7 +281,7 @@ export default function SmartAssistant() {
                       <div
                         className="text-[10px] font-medium mt-0.5"
                         style={{
-                          color: selected ? "rgba(255,255,255,0.85)" : "#A0896A",
+                          color: selected ? "#FFFFFF" : "#BCA585",
                         }}
                       >
                         {e.chip}
@@ -325,7 +325,7 @@ export default function SmartAssistant() {
                 <span className="text-[10px] uppercase tracking-widest text-text-muted font-semibold">
                   Reasoning
                 </span>
-                <Bars count={activeModel.power} color="#9B59B6" />
+                <Bars count={activeModel.power} color="#D5A4ED" />
               </div>
             </div>
 

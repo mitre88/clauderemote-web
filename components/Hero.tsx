@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useEffect, useRef } from "react";
 import RemoMascot from "./RemoMascot";
 import Particles from "./Particles";
@@ -54,9 +55,9 @@ export default function Hero() {
         aria-hidden="true"
       />
 
-      <div className="relative z-10 max-w-6xl mx-auto px-6 py-24 flex flex-col lg:flex-row items-center gap-16">
+      <div className="relative z-10 w-full max-w-6xl mx-auto px-6 py-24 flex flex-col lg:flex-row items-center gap-16">
         {/* Text content */}
-        <div className="flex-1 text-center lg:text-left">
+        <div className="w-full lg:flex-1 text-center lg:text-left">
           {/* Badge */}
           <div
             className="fade-in-element opacity-0 translate-y-8 transition-all duration-700 inline-flex items-center gap-2 px-4 py-2 rounded-full mb-8"
@@ -73,7 +74,7 @@ export default function Hero() {
           </div>
 
           <h1
-            className="fade-in-element opacity-0 translate-y-8 transition-all duration-700 font-black text-5xl lg:text-7xl leading-tight mb-6"
+            className="fade-in-element opacity-0 translate-y-8 transition-all duration-700 font-black text-[min(11vw,3rem)] lg:text-7xl leading-tight mb-6"
             style={{ transitionDelay: "100ms" }}
           >
             <span className="gradient-text">Claude</span>
@@ -104,31 +105,21 @@ export default function Hero() {
               className="btn-primary text-lg"
               target="_blank"
               rel="noopener noreferrer"
-              aria-label="Download ClaudeRemote on the App Store"
             >
-              <svg width="20" height="20" viewBox="0 0 20 20" fill="white" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
                 <path d="M14.5 10.5c0-2.2 1.8-3.3 1.9-3.3-1-1.5-2.6-1.7-3.2-1.7-1.4-.1-2.7.8-3.4.8-.7 0-1.7-.8-2.9-.8-1.5 0-2.8.9-3.6 2.2-1.5 2.6-.4 6.5 1.1 8.6.7 1 1.6 2.2 2.7 2.1 1.1 0 1.5-.7 2.8-.7 1.4 0 1.7.7 2.9.7 1.1 0 1.9-1 2.7-2.1.8-1.2 1.1-2.3 1.1-2.4-.1 0-2.1-.8-2.1-3.4zM12.4 4.2c.6-.7 1-1.7.9-2.7-.9 0-1.9.6-2.5 1.3-.6.6-1 1.6-.9 2.6 1 .1 1.9-.5 2.5-1.2z" />
               </svg>
               Download on App Store
             </a>
 
-            <a
-              href="https://github.com/mitre88/clauderemote"
-              className="btn-secondary text-lg"
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="View ClaudeRemote on GitHub"
-            >
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z" />
-              </svg>
-              View on GitHub
-            </a>
+            <Link href="/support" className="btn-secondary text-lg">
+                Support
+              </Link>
           </div>
 
           {/* Stats row */}
           <div
-            className="fade-in-element opacity-0 translate-y-8 transition-all duration-700 flex gap-8 mt-12 justify-center lg:justify-start"
+            className="fade-in-element opacity-0 translate-y-8 transition-all duration-700 grid grid-cols-2 sm:flex gap-8 mt-12 justify-center lg:justify-start"
             style={{ transitionDelay: "500ms" }}
           >
             {[
@@ -181,7 +172,7 @@ export default function Hero() {
       </div>
 
       {/* Scroll indicator */}
-      <div className="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 text-text-muted">
+      <div className="absolute bottom-1 lg:bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 text-text-muted">
         <span className="text-xs uppercase tracking-widest">Scroll</span>
         <div className="w-px h-12 bg-gradient-to-b from-brand-orange to-transparent" />
       </div>

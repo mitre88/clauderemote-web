@@ -47,8 +47,8 @@ export default function MeetRemo() {
 
   const moodButtons: Array<{ mood: MoodState; label: string; color: string; emoji: string }> = [
     { mood: "idle", label: "Idle", color: "#87CEEB", emoji: "😌" },
-    { mood: "happy", label: "Happy", color: "#4CAF50", emoji: "😊" },
-    { mood: "thinking", label: "Thinking", color: "#9B59B6", emoji: "🤔" },
+    { mood: "happy", label: "Happy", color: "#80D885", emoji: "😊" },
+    { mood: "thinking", label: "Thinking", color: "#D5A4ED", emoji: "🤔" },
     { mood: "excited", label: "Excited", color: "#FF8C00", emoji: "🎉" },
   ];
 
@@ -79,6 +79,7 @@ export default function MeetRemo() {
 
             {/* Speech bubble */}
             <div
+              aria-live="polite"
               className="mt-4 relative px-5 py-3 rounded-2xl text-sm font-medium max-w-48 text-center"
               style={{
                 background: "rgba(42, 31, 16, 0.9)",
@@ -108,9 +109,10 @@ export default function MeetRemo() {
                   style={{
                     background: mood === btn.mood ? `${btn.color}30` : "rgba(42,31,16,0.6)",
                     border: `1px solid ${mood === btn.mood ? btn.color : "rgba(255,140,0,0.15)"}`,
-                    color: mood === btn.mood ? btn.color : "#A0896A",
+                    color: mood === btn.mood ? btn.color : "#BCA585",
                     transform: mood === btn.mood ? "scale(1.05)" : "scale(1)",
                   }}
+                  aria-pressed={mood === btn.mood}
                   aria-label={`Set Remo mood to ${btn.label}`}
                 >
                   {btn.emoji} {btn.label}
@@ -157,13 +159,13 @@ export default function MeetRemo() {
                 {
                   state: "When builds succeed",
                   reaction: "Remo does a happy dance, tail wagging",
-                  color: "#4CAF50",
+                  color: "#80D885",
                   emoji: "🎉",
                 },
                 {
                   state: "During long tasks",
                   reaction: "Remo enters thinking mode, thinking bubbles floating up",
-                  color: "#9B59B6",
+                  color: "#D5A4ED",
                   emoji: "🤔",
                 },
                 {

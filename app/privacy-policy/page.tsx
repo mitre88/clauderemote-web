@@ -1,10 +1,11 @@
-import type { Metadata } from "next";
+import { pageMetadata } from "../pageMetadata";
 import Link from "next/link";
 
-export const metadata: Metadata = {
-  title: "Privacy Policy — ClaudeRemote",
-  description: "ClaudeRemote privacy policy. Learn how we handle your data — spoiler: we don't collect any.",
-};
+export const metadata = pageMetadata(
+  "/privacy-policy",
+  "Privacy Policy — ClaudeRemote",
+  "ClaudeRemote privacy policy. Learn how we handle your data — spoiler: we don't collect any.",
+);
 
 export default function PrivacyPolicy() {
   return (
@@ -55,7 +56,7 @@ export default function PrivacyPolicy() {
         >
           Privacy Policy
         </h1>
-        <p className="text-sm mb-12" style={{ color: "#7A6A50" }}>
+        <p className="text-sm mb-12" style={{ color: "#BCA585" }}>
           Last updated: January 1, 2026
         </p>
 
@@ -152,17 +153,7 @@ export default function PrivacyPolicy() {
             </h2>
             <p className="leading-relaxed" style={{ color: "#A0896A" }}>
               ClaudeRemote is open source. You can inspect every line of code that runs on your device
-              at{" "}
-              <a
-                href="https://github.com/mitre88/clauderemote"
-                className="underline hover:text-brand-orange transition-colors"
-                style={{ color: "#FF8C00" }}
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                github.com/mitre88/clauderemote
-              </a>
-              . Privacy claims are verifiable.
+              at github.com/mitre88/clauderemote. Privacy claims are verifiable.
             </p>
           </section>
 
@@ -182,15 +173,7 @@ export default function PrivacyPolicy() {
             </h2>
             <p className="leading-relaxed" style={{ color: "#A0896A" }}>
               For privacy-related questions, open an issue on our{" "}
-              <a
-                href="https://github.com/mitre88/clauderemote"
-                className="underline hover:text-brand-orange transition-colors"
-                style={{ color: "#FF8C00" }}
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                GitHub repository
-              </a>{" "}
+              GitHub repository{" "}
               or visit our{" "}
               <Link
                 href="/support"

@@ -7,19 +7,19 @@
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://clauderemote-web.vercel.app/privacy-policy/</loc>
+    <loc>https://clauderemote-web.vercel.app/privacy-policy</loc>
     <lastmod>2026-01-01</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://clauderemote-web.vercel.app/terms-of-service/</loc>
+    <loc>https://clauderemote-web.vercel.app/terms-of-service</loc>
     <lastmod>2026-01-01</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://clauderemote-web.vercel.app/support/</loc>
+    <loc>https://clauderemote-web.vercel.app/support</loc>
     <lastmod>2026-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
